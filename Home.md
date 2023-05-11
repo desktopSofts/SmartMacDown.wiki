@@ -1,6 +1,8 @@
 # 调试环境搭建
 在.vscode文件下新建如下两个文件；即可按F5 开启调试模式
+
 **launch.json**
+
 `{
     "version": "0.2.0",
     "configurations": [
@@ -40,6 +42,7 @@
 `
 
 **tasks.json**
+
 `{
     "version": "2.0.0",
     "tasks": [
